@@ -20,7 +20,7 @@ solana-program = "1.7.11"
 metaplex-token-vault = { path = "../../token-vault/program", features = [ "no-entrypoint" ], version="0.0.1" }
 spl-token = { version="3.1.1", features = [ "no-entrypoint" ] }
 thiserror = "1.0"
-borsh = "0.9.1"
+borsh = "1.6.0"
 
 [dev-dependencies]
 solana-sdk = "1.7.11"
